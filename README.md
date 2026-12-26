@@ -52,10 +52,9 @@ Crave-Cart/
 
 ## ⚙️ Setup and Installation
 Clone the Repository:
-git clone [https://github.com/gouri-biswas23/Crave-Cart.git](https://github.com/gouri-biswas23/Crave-Cart.git)
-Import into IDE:
+git clone [Amishaprasad28](https://github.com/Amishaprasad28)
 
-Open Eclipse IDE (Enterprise Edition) or VS Code.
+Import into IDE:  Open Eclipse IDE (Enterprise Edition) or VS Code.
 
 Import the project as an Existing Maven Project or Dynamic Web Project.
 
@@ -69,4 +68,6 @@ Right-click the project -> Run As -> Run on Server.
 Open your browser and navigate to: http://localhost:8080/Crave-Cart/
 
 ## 👩‍💻 Author
-Gouri Biswas — gouri-biswas23
+
+- **Amisha Prasad** — [Amishaprasad28](https://github.com/Amishaprasad28)
+**Repository:** [Crave-Cart](https://github.com/Amishaprasad28/Crave-Cart)
