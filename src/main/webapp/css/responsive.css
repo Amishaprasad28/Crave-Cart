@@ -1,0 +1,252 @@
+/* Responsive Styles for CraveBox */
+
+/* --- Tablet / Small Laptop Devices (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+  .container {
+    padding: 0 32px;
+  }
+
+  .hero {
+    padding: 140px 0 60px 0;
+  }
+
+  .hero-grid {
+    gap: 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 44px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .offer-banner {
+    padding: 40px;
+  }
+
+  .offer-content h2 {
+    font-size: 32px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* --- Mobile / Tablet Portrait (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+  /* Navigation mobile menu */
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1100;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: var(--charcoal);
+    border-radius: 2px;
+    transition: all var(--transition-fast);
+    transform-origin: left center;
+  }
+
+  /* Hamburger transform animations on active */
+  .menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg);
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+    width: 0;
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg);
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--white);
+    box-shadow: var(--shadow-lg);
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 100px 40px 40px 40px;
+    gap: 24px;
+    transition: right var(--transition-normal);
+    z-index: 1050;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    width: 100%;
+    display: block;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(140, 131, 120, 0.1);
+  }
+
+  .nav-links a::after {
+    display: none;
+  }
+
+  .header-actions {
+    margin-right: 16px;
+  }
+
+  /* Hero Section Mobile stack */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 48px;
+  }
+
+  .hero-content {
+    align-items: center;
+  }
+
+  .tagline-badge {
+    align-self: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-image-container {
+    order: -1; /* Image first on mobile */
+  }
+
+  .hero-img {
+    max-width: 380px;
+  }
+
+  /* Search Section Stack */
+  .search-form {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .search-box-wrapper .btn-primary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Offer Banner */
+  .offer-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .offer-content {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .offer-badge {
+    align-self: center;
+  }
+
+  .offer-action {
+    width: 100%;
+  }
+
+  .offer-action .btn-primary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* --- Mobile Devices (max-width: 580px) --- */
+@media screen and (max-width: 580px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero {
+    padding: 120px 0 50px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-actions button,
+  .hero-actions a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .footer-legal {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
